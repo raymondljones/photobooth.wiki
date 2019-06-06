@@ -1,0 +1,1 @@
+_This assumes you have a Raspberry Pi dedicated to this project. Once the WiFi AP is configured, the Pi will no longer have internet access unless plugged in via ethernet._
