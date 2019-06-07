@@ -1,5 +1,5 @@
 ### Run these commands
-Make sure you `cd` (vie the command line) into the project directory (where the quick-install.sh file is)
+Make sure you `cd` (via the command line) into the project directory (where the quick-install.sh file is)
 `sudo bash`
 `sh quick-install.sh`
 
