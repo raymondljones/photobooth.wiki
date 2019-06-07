@@ -1,5 +1,3 @@
-# PhotoBooth Rpi Project
-
 Clone this project into the directory of your choice on your Pi
 
 ## Dependencies
