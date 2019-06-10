@@ -1,3 +1,5 @@
+![Photobooth - HTML5 & NodeJS](https://photobooth.raymondlewisjones.com/images/card.jpg)
+
 ### Run these commands
 Make sure you `cd` (via the command line) into the project directory (where the quick-install.sh file is)
 `sudo bash`
