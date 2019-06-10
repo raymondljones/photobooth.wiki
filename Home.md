@@ -1,6 +1,6 @@
-# Welcome to the PhotoBooth Rpi Project
-
 ![Photobooth - HTML5 & NodeJS](https://photobooth.raymondlewisjones.com/images/card.jpg)
+
+# Welcome to the PhotoBooth Rpi Project
 
 This project started as something I built for my daughter's school dance. I wanted something fun for her and her friends to remember the event (which was the last time they would all be together at their school). It turned into a shameless promotion for the company I work at (where I was hoping that visiting clients would use the photobooth to document their visit to our office).
 
