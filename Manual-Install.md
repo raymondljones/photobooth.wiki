@@ -1,3 +1,5 @@
+![Photobooth - HTML5 & NodeJS](https://photobooth.raymondlewisjones.com/images/card.jpg)
+
 Clone this project into the directory of your choice on your Pi
 
 ## Dependencies
