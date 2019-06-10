@@ -1,3 +1,5 @@
+![Photobooth - HTML5 & NodeJS](https://photobooth.raymondlewisjones.com/images/card.jpg)
+
 ## 2 ways of installing
 _Note: download this project into a directory of your choosing_
 _If you download as zip file, unzip the file first_
